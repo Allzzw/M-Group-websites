@@ -1019,6 +1019,16 @@ html[lang="zh-CN"] .section h2 {
   min-width: 0;
 }
 
+.journal-metrics-note {
+  margin: 0 0 16px;
+  font-size: var(--fs-small);
+  color: var(--muted);
+}
+
+.journal-metrics-note a {
+  text-decoration: underline;
+}
+
 .publication-list {
   margin: 0;
   padding: 0 0 0 2.6em;
@@ -1040,8 +1050,19 @@ html[lang="zh-CN"] .section h2 {
   font-variant-numeric: tabular-nums;
 }
 
-.publication-item em {
-  font-style: normal;
+.publication-journal {
+  font-weight: 700;
+}
+
+.journal-metrics {
+  display: inline-block;
+  padding: 0 6px;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  color: var(--muted);
+  font-size: var(--fs-label);
+  line-height: 1.6;
+  white-space: nowrap;
 }
 
 .author-role {
